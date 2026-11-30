@@ -1,5 +1,5 @@
 ---
-title: "Indecomposability and irreducibility of monomial representations for set-theoretical solutions to the Yang-Baxter equation"
+title: "On Dehornoy's representation for the Yang-Baxter equation"
 authors:
 - Carsten Dietzel
 - Edouard Feingesicht
